@@ -1,0 +1,2 @@
+# Kane-County-Property-Tax-Appeal-Guidance-for-Homeowners-and-Real-Estate-Owners-
+Property owners in Kane County Illinois often review their annual Kane County property tax bill with questions about how their assessment was determined. As property values continue to change, many homeowners and commercial owners look for ways to ensure their Kane County property taxes reflect fair and accurate market conditions. 
